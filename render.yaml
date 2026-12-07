@@ -1,0 +1,24 @@
+# Render blueprint: a free web service for the Eghterab instance.
+# The database lives in Postgres (Neon), not on Render's disk, because the free
+# instance's filesystem does not survive a redeploy.
+services:
+  - type: web
+    name: eghterab
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    autoDeploy: true
+    buildCommand: npm install
+    startCommand: node server.mjs
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: MAX_ACCOUNTS
+        value: "20"
+      # pasted from the Neon dashboard by the owner; never committed
+      - key: DATABASE_URL
+        sync: false
+      # the first-owner key; chosen by the owner; never committed
+      - key: SETUP_SECRET
+        sync: false

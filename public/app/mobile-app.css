@@ -1,0 +1,41 @@
+/* Eghterab mobile app: real phone app, no phone mockup, no marketing copy */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #0A0B0C; color: #F3F1EC; font-family: "Segoe UI", system-ui, -apple-system, "Noto Naskh Arabic", Tahoma, sans-serif; overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+#root { height: 100%; }
+body { -webkit-font-smoothing: antialiased; }
+
+.mb-app { height: 100vh; height: 100dvh; display: flex; flex-direction: column; background: #0A0B0C; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+.mb-top { display: flex; align-items: center; gap: 10px; padding: 10px 16px 9px; border-bottom: 1px solid #1F2428; flex: 0 0 auto; }
+.mb-brand { font-weight: 800; font-size: 15px; }
+.mb-note { font-size: 10px; color: #7E878C; }
+.mb-lang { margin-inline-start: auto; display: inline-flex; gap: 2px; background: #15181B; border: 1px solid #262A2E; border-radius: 999px; padding: 2px; }
+.mb-lang button { background: none; border: 0; color: #8A9296; font-family: inherit; font-size: 10px; padding: 3px 9px; border-radius: 999px; }
+.mb-lang button.on { background: #1E2A24; color: #C9E7D6; }
+.ap-top .mb-lang { margin-inline-start: 0; }
+
+.mb-badge { font-size: 8.5px; font-weight: 800; letter-spacing: .03em; color: #C9E7D6; background: #16201B; border: 1px solid #24322A; border-radius: 6px; padding: 3px 5px; flex: 0 0 auto; }
+
+/* the mock phone frame goes away: this is the phone */
+.mg-notch, .mg-status { display: none !important; }
+.mg-phone {
+    width: 100% !important; height: 100% !important; flex: 1 1 auto; min-height: 0;
+    border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+    margin: 0 !important; padding: 0 !important; font-size: 14px;
+}
+.mg-view { scrollbar-width: none; }
+.mg-view::-webkit-scrollbar { display: none; }
+.mg-banner { top: 6px; }
+.mg-sheet { inset-inline: 8px; bottom: 8px; }
+
+.mb-strip { display: flex; align-items: center; gap: 8px; padding: 6px 14px 5px; border-bottom: 1px solid #16191C; background: #0C0E10; flex: 0 0 auto; }
+.mb-strip .mb-note { font-size: 9.5px; }
+.mb-strip .mb-lang { margin-inline-start: auto; }
+.ap-top .ap-brand { font-size: 14px; }
+
+/* header: keep every control inside the screen on a 390px phone */
+.ap-top { padding: 7px 10px !important; gap: 6px !important; }
+.ap-top .ap-brand { font-size: 13.5px !important; }
+.ap-actions { gap: 3px !important; margin-inline-start: auto; }
+.ap-actions .ap-ic { padding: 3px !important; }
+.ap-actions .ap-sos { padding: 4px 8px !important; font-size: 11px !important; }
+.ap-actions .ap-st { padding: 4px 7px !important; font-size: 10px !important; }

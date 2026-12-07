@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+app-ui/node_modules/
+
+# local database and its write-ahead files
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# local environment files (never commit these; see README for the variables)
+.env
+.env.*
+!.env.example
+
+# build output that is not shipped
+app-ui/dist-ui/
+npm-debug.log*
+.DS_Store
