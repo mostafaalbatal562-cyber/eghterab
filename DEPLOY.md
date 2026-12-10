@@ -149,9 +149,10 @@ fullscreen, no browser bar) on a secure origin — HTTPS, or localhost on the la
 - `boundary.test.mjs` is the static check that the controller code only names the two tables it is allowed
   to read.
 
-## What I do after he finishes
+## After the first deploy
 
-1. Check the URL, confirm the setup screen and `0 / 20`.
-2. Walk him through creating his admin, then the first person.
-3. Add the email variables and confirm a real code reaches an inbox.
-4. Rebuild the Android and Windows builds against the URL and hand him new files.
+1. Open the address with `/app/`. The setup card should appear, and Control should read `0 / 20`.
+2. Create the admin account, then add the first person.
+3. When the Gmail app password exists, add `SMTP_URL` and `MAIL_FROM` in Render -> Environment and
+   confirm a code reaches an inbox.
+4. On the phone: open the same `/app/` address in Chrome -> menu -> **Add to home screen**.

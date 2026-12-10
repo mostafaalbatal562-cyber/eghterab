@@ -23,6 +23,10 @@ Then open `http://localhost:8787/app/`. With no `DATABASE_URL` the server create
 it asks for the owner's name, phone, email and a password of 10 characters or more, and creates the
 single admin account. After that, setup is closed for good because the instance is no longer empty.
 
+On the phone (Android), with the laptop on the same Wi-Fi: open `http://<laptop-ip>:8787/app/` in Chrome
+and use Add to home screen. Once the instance is hosted, the same works from anywhere with the https
+address. `DEPLOY.md` has the details.
+
 `START.bat` and `CONTROL.bat` do the same thing on Windows: they check for Node, start the server and
 open the right page.
 
@@ -38,7 +42,8 @@ open the right page.
 | `SMTP_URL`, `MAIL_FROM` | no | **yes** (`SMTP_URL`) | Gmail app password for verification codes. Nothing emails until these are set, and Control says so. |
 | `MAP_TILE_URL`, `MAP_ATTRIBUTION`, `MAP_PROVIDER`, `MAP_MAX_ZOOM` | no | no | Map tiles. Defaults to OpenStreetMap. |
 
-Secrets are typed into the host's dashboard by the owner. They are never committed and never sent in a
+`.env.example` lists the same names with empty values for a local copy. Secrets are typed into the
+host's dashboard by the owner. They are never committed and never sent in a
 message.
 
 ## Deploy (free)

@@ -4,7 +4,6 @@ mkdirSync('dist-ui', { recursive: true });
 await esbuild.build({
   entryPoints: ['src/main.tsx'], bundle: true, minify: true, jsx: 'automatic',
   target: ['chrome100'], define: { 'process.env.NODE_ENV': '"production"' },
-  alias: { '@instinct/files': './src/files-shim.tsx' },
   outfile: 'dist-ui/app.js', logLevel: 'warning',
 });
 copyFileSync('index.html', 'dist-ui/index.html');

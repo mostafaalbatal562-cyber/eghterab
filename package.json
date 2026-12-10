@@ -17,5 +17,6 @@
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.6.1"
-  }
+  },
+  "author": "Mostafa Albatal"
 }
